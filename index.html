@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🚀 我的项目展示</title>
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0a0a0f;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  header h1 {
+    font-size: 2.2em;
+    font-weight: 900;
+    background: linear-gradient(135deg, #00f0ff, #b347ea, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 0.08em;
+  }
+
+  header p {
+    color: #666;
+    margin-top: 10px;
+    font-size: 0.95em;
+  }
+
+  .project-card {
+    background: rgba(20, 20, 35, 0.8);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+    transition: all 0.3s;
+    backdrop-filter: blur(10px);
+  }
+
+  .project-card:hover {
+    border-color: rgba(179,71,234,0.4);
+    box-shadow: 0 0 30px rgba(179,71,234,0.1);
+    transform: translateY(-2px);
+  }
+
+  .project-card .icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+  }
+
+  .project-card h2 {
+    font-size: 1.4em;
+    color: #fff;
+    margin-bottom: 8px;
+    letter-spacing: 0.05em;
+  }
+
+  .project-card .desc {
+    color: #999;
+    font-size: 0.92em;
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  .project-card .tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+
+  .tag {
+    font-size: 0.75em;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+  }
+
+  .tag.html { background: rgba(227,76,38,0.15); border: 1px solid rgba(227,76,38,0.4); color: #e34c26; }
+  .tag.css  { background: rgba(38,77,228,0.15); border: 1px solid rgba(38,77,228,0.4); color: #264de4; }
+  .tag.js   { background: rgba(247,223,30,0.15); border: 1px solid rgba(247,223,30,0.4); color: #f7df1e; }
+  .tag.api  { background: rgba(57,255,20,0.12); border: 1px solid rgba(57,255,20,0.3); color: #39ff14; }
+  .tag.cv   { background: rgba(179,71,234,0.15); border: 1px solid rgba(179,71,234,0.4); color: #b347ea; }
+
+  .links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 0.9em;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: 0.05em;
+    transition: all 0.3s;
+  }
+
+  .link-live {
+    background: rgba(0,240,255,0.08);
+    border: 1px solid rgba(0,240,255,0.4);
+    color: #00f0ff;
+  }
+
+  .link-live:hover {
+    background: rgba(0,240,255,0.18);
+    box-shadow: 0 0 20px rgba(0,240,255,0.25);
+  }
+
+  .link-local {
+    background: rgba(255,215,0,0.08);
+    border: 1px solid rgba(255,215,0,0.4);
+    color: #ffd700;
+  }
+
+  .link-local:hover {
+    background: rgba(255,215,0,0.18);
+    box-shadow: 0 0 20px rgba(255,215,0,0.25);
+  }
+
+  .link-github {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #ccc;
+  }
+
+  .link-github:hover {
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 0 15px rgba(255,255,255,0.15);
+  }
+
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #444;
+    font-size: 0.8em;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>🚀 我的项目展示</h1>
+    <p>记录每一个从零到一的作品</p>
+  </header>
+
+  <!-- ========== 项目 1：粒子手势控制 ========== -->
+  <div class="project-card">
+    <div class="icon">✨</div>
+    <h2>粒子手势控制</h2>
+    <p class="desc">
+      1000 个发光粒子，通过摄像头手势识别实时控制。张开手掌粒子散开到全屏，握拳则用极坐标聚拢成中心光团（非死点），Lerp 平滑过渡。
+    </p>
+    <div class="tags">
+      <span class="tag html">HTML</span>
+      <span class="tag css">CSS</span>
+      <span class="tag js">JavaScript</span>
+      <span class="tag cv">MediaPipe CV</span>
+    </div>
+    <div class="links">
+      <a class="link-live" href="https://sonnet0112.github.io/cyber-fortune/" target="_blank">🌐 在线访问</a>
+      <a class="link-local" href="file:///D:/claude/cyber-fortune/index.html">💻 本地打开</a>
+      <a class="link-github" href="https://github.com/SONNET0112/cyber-fortune" target="_blank">📁 GitHub 仓库</a>
+    </div>
+  </div>
+
+  <!-- ========== 项目 2：赛博算命运势生成器 ========== -->
+  <div class="project-card">
+    <div class="icon">🏮</div>
+    <h2>赛博算命运势生成器 · 霓虹寺</h2>
+    <p class="desc">
+      赛博朋克寺庙风格的 AI 运势签文生成器。输入今日所做和心情，调用 DeepSeek API 实时生成签文，包含签文等级、幸运色、幸运数字、宜忌事项、箴言和明日预告。支持保存到本地和查看历史。
+    </p>
+    <div class="tags">
+      <span class="tag html">HTML</span>
+      <span class="tag css">CSS</span>
+      <span class="tag js">JavaScript</span>
+      <span class="tag api">DeepSeek API</span>
+    </div>
+    <div class="links">
+      <a class="link-live" href="https://sonnet0112.github.io/cyber-fortune/cyber-fortune.html" target="_blank">🌐 在线访问</a>
+      <a class="link-local" href="file:///D:/claude/cyber-fortune/cyber-fortune.html">💻 本地打开</a>
+      <a class="link-github" href="https://github.com/SONNET0112/cyber-fortune" target="_blank">📁 GitHub 仓库</a>
+    </div>
+  </div>
+
+  <!-- ========== 项目 3：赛博养生喝水提醒器 ========== -->
+  <div class="project-card">
+    <div class="icon">💧</div>
+    <h2>赛博养生喝水提醒器</h2>
+    <p class="desc">
+      极简治愈系喝水提醒网页应用。毛玻璃拟态 UI + 日夜模式自动切换，定时弹窗提醒配合桌面通知，拟物化水杯进度条记录每日饮水量，支持 LocalStorage 记忆和后台防休眠。
+    </p>
+    <div class="tags">
+      <span class="tag html">HTML</span>
+      <span class="tag css">CSS</span>
+      <span class="tag js">JavaScript</span>
+    </div>
+    <div class="links">
+      <a class="link-live" href="https://sonnet0112.github.io/cloud-water-reminder/" target="_blank">🌐 在线访问</a>
+      <a class="link-local" href="file:///D:/claude/water-reminder/index.html">💻 本地打开</a>
+      <a class="link-github" href="https://github.com/SONNET0112/cloud-water-reminder" target="_blank">📁 GitHub 仓库</a>
+    </div>
+  </div>
+
+  <!-- ========== 项目 4：AI 智能总结助手 ========== -->
+  <div class="project-card">
+    <div class="icon">🤖</div>
+    <h2>AI 智能总结助手</h2>
+    <p class="desc">
+      Apple 风格极简主义网页应用。毛玻璃拟态卡片 + 柔和氛围光背景，宽大圆角输入框支持粘贴视频/网页链接，一键触发 AI 内容总结，含加载动画和优雅结果呈现，响应式适配移动端。
+    </p>
+    <div class="tags">
+      <span class="tag html">HTML</span>
+      <span class="tag css">CSS</span>
+      <span class="tag js">JavaScript</span>
+    </div>
+    <div class="links">
+      <a class="link-live" href="https://sonnet0112.github.io/ai-smart-summary/" target="_blank">🌐 在线访问</a>
+      <a class="link-local" href="file:///D:/claude/ai-summary/index.html">💻 本地打开</a>
+      <a class="link-github" href="https://github.com/SONNET0112/ai-smart-summary" target="_blank">📁 GitHub 仓库</a>
+    </div>
+  </div>
+
+  <!-- 未来更多项目可以继续添加 ↑ -->
+
+</div>
+
+<footer>
+  Powered by Claude Code · 持续更新中 🛠
+</footer>
+
+</body>
+</html>
